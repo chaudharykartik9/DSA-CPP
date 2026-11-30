@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0231-power-of-two) |
 | [0241-different-ways-to-add-parentheses](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0241-different-ways-to-add-parentheses) |
 | [0628-maximum-product-of-three-numbers](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 ## Newton's Method
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0231-power-of-two) |
 | [0241-different-ways-to-add-parentheses](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0241-different-ways-to-add-parentheses) |
 ## Sorting
 |  |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0231-power-of-two) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Memoization
 |  |
