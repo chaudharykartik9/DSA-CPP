@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0023-merge-k-sorted-lists) |
+| [0191-number-of-1-bits](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0240-search-a-2d-matrix-ii) |
 ## Breadth-First Search
 |  |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0078-subsets) |
+| [0191-number-of-1-bits](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0191-number-of-1-bits) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Memoization
 |  |
