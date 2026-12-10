@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0719-find-k-th-smallest-pair-distance) |
+| [0860-lemonade-change](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0860-lemonade-change) |
 ## Quicksort
 |  |
 | ------- |
