@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1552-magnetic-force-between-two-balls) |
 | [1901-find-a-peak-element-ii](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1901-find-a-peak-element-ii) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2295-replace-elements-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2643-row-with-maximum-ones](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2643-row-with-maximum-ones) |
 ## Binary Search
 |  |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0013-roman-to-integer) |
 | [0140-word-break-ii](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0140-word-break-ii) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2295-replace-elements-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -237,4 +239,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0455-assign-cookies) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
