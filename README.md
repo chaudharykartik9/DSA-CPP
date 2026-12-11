@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1552-magnetic-force-between-two-balls) |
+| [1710-maximum-units-on-a-truck](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1710-maximum-units-on-a-truck) |
 | [1901-find-a-peak-element-ii](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1901-find-a-peak-element-ii) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2295-replace-elements-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1552-magnetic-force-between-two-balls](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1552-magnetic-force-between-two-balls) |
+| [1710-maximum-units-on-a-truck](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1710-maximum-units-on-a-truck) |
 ## Two Pointers
 |  |
 | ------- |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0860-lemonade-change) |
+| [1710-maximum-units-on-a-truck](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1710-maximum-units-on-a-truck) |
 ## Quicksort
 |  |
 | ------- |
