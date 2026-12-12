@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2295-replace-elements-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2643-row-with-maximum-ones](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2643-row-with-maximum-ones) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0241-different-ways-to-add-parentheses) |
 | [0628-maximum-product-of-three-numbers](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [1486-xor-operation-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1486-xor-operation-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Newton's Method
 |  |
 | ------- |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0719-find-k-th-smallest-pair-distance](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1552-magnetic-force-between-two-balls](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1552-magnetic-force-between-two-balls) |
 | [1710-maximum-units-on-a-truck](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1710-maximum-units-on-a-truck) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0860-lemonade-change) |
 | [1710-maximum-units-on-a-truck](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1710-maximum-units-on-a-truck) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quicksort
 |  |
 | ------- |
