@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0240-search-a-2d-matrix-ii) |
 | [0322-coin-change](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0241-different-ways-to-add-parentheses) |
 | [0322-coin-change](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0435-non-overlapping-intervals) |
 ## Manacher
 |  |
 | ------- |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0860-lemonade-change) |
 | [1710-maximum-units-on-a-truck](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1710-maximum-units-on-a-truck) |
