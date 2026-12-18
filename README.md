@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2295-replace-elements-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2643-row-with-maximum-ones](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2643-row-with-maximum-ones) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0435-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Manacher
 |  |
 | ------- |
@@ -260,4 +262,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
