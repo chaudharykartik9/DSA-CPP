@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1552-magnetic-force-between-two-balls) |
 | [1710-maximum-units-on-a-truck](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1710-maximum-units-on-a-truck) |
 | [1901-find-a-peak-element-ii](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1901-find-a-peak-element-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2295-replace-elements-in-an-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2643-row-with-maximum-ones](https://github.com/chaudharykartik9/DSA-CPP/tree/master/2643-row-with-maximum-ones) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0151-reverse-words-in-a-string) |
 | [0455-assign-cookies](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0455-assign-cookies) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/chaudharykartik9/DSA-CPP/tree/master/0719-find-k-th-smallest-pair-distance) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/chaudharykartik9/DSA-CPP/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/chaudharykartik9/DSA-CPP/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Dynamic Programming
 |  |
